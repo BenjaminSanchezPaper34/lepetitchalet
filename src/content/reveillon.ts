@@ -1,7 +1,7 @@
 /**
  * Menu du 31 décembre (réveillon) — affiché automatiquement sur l'accueil et la carte
  * du 17 au 31 décembre inclus (pages régénérées chaque jour), puis masqué.
- * Source : fichier de caisse de Seb (FORMULES) + A4 MENUDU31-A4-LEPETITCHALET.indd, 13/11/2026.
+ * Source : fichier de caisse de Seb (FORMULES) + A4 MENUDU31-A4-LEPETITCHALET.indd, 13/11/2026, corrigé le 02/12/2026 (volaille, mise en bouche).
  */
 import type { Locale } from "./i18n";
 
@@ -29,12 +29,12 @@ export const reveillon = {
   /** Étapes du menu ; une étape à plusieurs plats se lit « au choix » (séparés par « ou »). */
   etapes: [
     { titre: { fr: "Pour commencer", ca: "Per començar", es: "Para empezar", en: "To begin" } as T,
-      plats: [{ fr: "Mignardises et coupe de bienvenue, bonbon au foie gras et cuillère de caviar.", ca: "Mignardises i copa de benvinguda, bombó de foie gras i cullerada de caviar.", es: "Mignardises y copa de bienvenida, bombón de foie gras y cucharita de caviar.", en: "Petits fours and a welcome glass, foie gras bonbon and a spoonful of caviar." }] as T[], choix: false },
+      plats: [{ fr: "Mignardises et coupe de bienvenue.", ca: "Mignardises i copa de benvinguda.", es: "Mignardises y copa de bienvenida.", en: "Petits fours and a welcome glass." }] as T[], choix: false },
     { titre: { fr: "Entrées", ca: "Entrants", es: "Entrantes", en: "Starters" } as T,
       plats: [{ fr: "Saumon gravlax.", ca: "Salmó gravlax.", es: "Salmón gravlax.", en: "Gravlax salmon." },
               { fr: "Foie gras maison et sa confiture de figue.", ca: "Foie gras casolà amb melmelada de figues.", es: "Foie gras casero con mermelada de higo.", en: "Homemade foie gras with fig jam." }] as T[], choix: true },
     { titre: { fr: "Plats", ca: "Plats principals", es: "Platos principales", en: "Main courses" } as T,
-      plats: [{ fr: "Suprême de pintade sauce aux morilles et sa purée maison.", ca: "Suprema de pintada amb salsa de múrgoles i puré casolà.", es: "Suprema de pintada con salsa de colmenillas y puré casero.", en: "Guinea fowl supreme with morel sauce and homemade mashed potatoes." },
+      plats: [{ fr: "Suprême de volaille sauce aux morilles et sa purée maison.", ca: "Suprema de pollastre amb salsa de múrgoles i puré casolà.", es: "Suprema de pollo con salsa de colmenillas y puré casero.", en: "Chicken supreme with morel sauce and homemade mashed potatoes." },
               { fr: "Tataki de thon sauce vierge, amandes, pistaches, légumes croquants et mangue, risotto au safran.", ca: "Tataki de tonyina, salsa verge, ametlles, festucs, verdures cruixents i mango, risotto de safrà.", es: "Tataki de atún, salsa virgen, almendras, pistachos, verduras crujientes y mango, risotto de azafrán.", en: "Tuna tataki, sauce vierge, almonds, pistachios, crunchy vegetables and mango, saffron risotto." }] as T[], choix: true },
     { titre: { fr: "Avant le dessert", ca: "Abans de les postres", es: "Antes del postre", en: "Before dessert" } as T,
       plats: [{ fr: "Assortiment de fromages.", ca: "Selecció de formatges.", es: "Surtido de quesos.", en: "Selection of cheeses." }] as T[], choix: false },
