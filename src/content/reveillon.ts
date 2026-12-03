@@ -1,6 +1,6 @@
 /**
- * Menu du 31 décembre (réveillon) — affiché automatiquement sur l'accueil et la carte
- * du 17 au 31 décembre inclus (pages régénérées chaque jour), puis masqué.
+ * Menu du 31 décembre (réveillon) : affiché sur l'accueil et la carte
+ * du 3 au 31 décembre inclus (validé par Seb le 03/12/2026, pour pousser les réservations), puis masqué.
  * Source : fichier de caisse de Seb (FORMULES) + A4 MENUDU31-A4-LEPETITCHALET.indd, 13/11/2026, corrigé le 02/12/2026 (volaille, mise en bouche).
  */
 import type { Locale } from "./i18n";
@@ -8,13 +8,14 @@ import type { Locale } from "./i18n";
 type T = Record<Locale, string>;
 
 export const reveillon = {
-  debut: "2026-12-17",
+  debut: "2026-12-03",
   fin: "2026-12-31",
   prix: 110,
   prixEnfant: 45,
   groupe: "Non-Stop",
   titre: { fr: "Menu du 31 décembre", ca: "Menú de Cap d’Any", es: "Menú de Nochevieja", en: "New Year’s Eve menu" } as T,
   kicker: { fr: "Réveillon de la Saint-Sylvestre", ca: "Revetlla de Cap d’Any", es: "Cena de Nochevieja", en: "New Year’s Eve dinner" } as T,
+  accroche: { fr: "Les réservations sont ouvertes : réservez votre table dès maintenant.", ca: "Les reserves ja són obertes: reserveu la vostra taula ara mateix.", es: "Las reservas ya están abiertas: reserve su mesa desde ahora.", en: "Bookings are now open: reserve your table today." } as T,
   horsBoissons: { fr: "hors vin et boissons", ca: "sense begudes", es: "bebidas no incluidas", en: "excluding wine and drinks" } as T,
   enfant: { fr: "menu enfant", ca: "menú infantil", es: "menú infantil", en: "children’s menu" } as T,
   musique: { fr: "Animation musicale avec le groupe", ca: "Animació musical amb el grup", es: "Música en directo con el grupo", en: "Live music with the band" } as T,

@@ -13,6 +13,7 @@ export default function Reveillon({ locale, variante = "accueil" }: { locale: Lo
       <div className="mx-auto max-w-3xl rounded-3xl bg-bois px-6 py-10 text-creme shadow-[var(--shadow-bois)] sm:px-12 sm:py-14" data-reveal>
         <p className="kicker flex items-center gap-2 !text-creme/80"><PartyPopper aria-hidden="true" className="h-4 w-4" />{r.kicker[locale]}</p>
         <h2 id="reveillon-titre" className="titre-section mt-3 !text-creme">{r.titre[locale]}</h2>
+        <p className="mt-3 text-lg font-semibold">{r.accroche[locale]}</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <p className="rounded-2xl bg-creme/10 px-4 py-2"><span className="text-2xl tabular-nums">{formatPrix(r.prix, locale)}</span> <span className="text-sm text-creme/80">{r.horsBoissons[locale]}</span></p>
           <p className="rounded-2xl bg-creme/10 px-4 py-2"><span className="text-2xl tabular-nums">{formatPrix(r.prixEnfant, locale)}</span> <span className="text-sm text-creme/80">{r.enfant[locale]}</span></p>
