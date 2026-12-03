@@ -7,6 +7,9 @@ import { formatPrix } from "@/content/menu";
 
 const r = reveillon;
 
+/** Nom du groupe avec les guillemets de chaque langue. */
+const groupe = (locale: Locale) => (locale === "en" ? `“${r.groupe}”` : `«\u00a0${r.groupe}\u00a0»`);
+
 /**
  * Menu du 31 décembre, visible du 3 au 31 décembre (voir content/reveillon.ts).
  * Accueil : encadré bois compact (prix + réserver + lien vers la carte).
@@ -28,7 +31,7 @@ function ReveillonAccueil({ locale }: { locale: Locale }) {
           <p className="kicker flex items-center gap-2 !text-creme/80"><PartyPopper aria-hidden="true" className="h-4 w-4" />{r.kicker[locale]}</p>
           <h2 id="reveillon-titre" className="titre-section mt-3 !text-creme lg:!text-[clamp(3rem,5.6vw,5rem)] lg:whitespace-nowrap">{r.titre[locale]}</h2>
           <p className="mt-4 text-lg font-semibold">{r.accroche[locale]}</p>
-          <p className="mt-4 flex items-center gap-2 text-base text-creme/90"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]}&nbsp;«&nbsp;{r.groupe}&nbsp;»</p>
+          <p className="mt-4 flex items-center gap-2 text-base text-creme/90"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]} {groupe(locale)}</p>
         </div>
         <div className="rounded-2xl bg-creme/10 p-6">
           <dl className="space-y-3">
@@ -99,7 +102,7 @@ function ReveillonCarte({ locale }: { locale: Locale }) {
         ))}
       </div>
 
-      <p className="mt-10 flex items-center justify-center gap-2 text-center text-base text-ecorce"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]}&nbsp;«&nbsp;{r.groupe}&nbsp;»</p>
+      <p className="mt-10 flex items-center justify-center gap-2 text-center text-base text-ecorce"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]} {groupe(locale)}</p>
       <div className="mt-6 flex justify-center">
         <a href={site.whatsappAvecMessage(r.message[locale])} target="_blank" rel="noopener" data-track="whatsapp" className="btn btn-bois">{r.reserver[locale]}</a>
       </div>
