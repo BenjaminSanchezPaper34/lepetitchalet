@@ -71,7 +71,7 @@ export function MenuLd({ locale }: { locale: Locale }) {
     "@context": "https://schema.org",
     "@type": "Menu",
     "@id": `${site.url}${routes[locale].carte}#menu`,
-    name: `${site.nom} — ${locale === "fr" ? "La carte" : locale === "en" ? "Menu" : "La carta"}`,
+    name: `${site.nom}, ${locale === "fr" ? "La carte" : locale === "en" ? "Menu" : "La carta"}`,
     inLanguage: locale,
     hasMenuSection: carte.map((r) => ({
       "@type": "MenuSection",

@@ -36,7 +36,7 @@ export const dict = {
       points: [
         "Restaurant de montagne au 39 avenue d’Encamp, au Pas de la Case, au pied des pistes de Grandvalira.",
         "Raclettes (classique ou Morbier), fondue savoyarde servie dans le pain, Mont d’Or, viandes et poissons au grill Josper, pâtes, desserts maison.",
-        "Ouvert de 12 h à 15 h et de 18 h à 23 h en semaine, de 11 h à 23 h le samedi et le dimanche — réouverture le vendredi 4 décembre 2026. Réservations au +376 855 436.",
+        "Ouvert de 12 h à 15 h et de 18 h à 23 h en semaine, de 11 h à 23 h le samedi et le dimanche. Réouverture le vendredi 4 décembre 2026. Réservations au +376 855 436.",
       ],
     },
     specialites: {
@@ -57,7 +57,7 @@ export const dict = {
     cartePreview: {
       kicker: "La carte",
       titre: "Généreuse, du midi au soir",
-      texte: "Entrées, spécialités montagnardes, grill, pâtes, desserts maison, crêpes et gaufres — et une carte des vins du Languedoc à la Rioja.",
+      texte: "Entrées, spécialités montagnardes, grill, pâtes, desserts maison, crêpes et gaufres, et une carte des vins du Languedoc à la Rioja.",
       cta: "Toute la carte",
       boissons: "Carte des boissons",
     },
@@ -120,7 +120,7 @@ export const dict = {
       points: [
         "Restaurant de muntanya a l’avinguda d’Encamp 39, al Pas de la Casa, a peu de les pistes de Grandvalira.",
         "Raclettes (clàssica o Morbier), fondue savoiana servida en pa, Mont d’Or, carns i peixos a la brasa Josper, pasta i postres casolanes.",
-        "Obert de 12.00 a 15.00 h i de 18.00 a 23.00 h de dilluns a divendres, d’11.00 a 23.00 h dissabte i diumenge — reobertura el divendres 4 de desembre de 2026. Reserves: +376 855 436.",
+        "Obert de 12.00 a 15.00 h i de 18.00 a 23.00 h de dilluns a divendres, d’11.00 a 23.00 h dissabte i diumenge. Reobertura el divendres 4 de desembre de 2026. Reserves: +376 855 436.",
       ],
     },
     specialites: {
@@ -141,7 +141,7 @@ export const dict = {
     cartePreview: {
       kicker: "La carta",
       titre: "Generosa, de migdia a nit",
-      texte: "Entrants, especialitats de muntanya, brasa, pasta, postres casolanes, creps i gofres — i una carta de vins del Llenguadoc a la Rioja.",
+      texte: "Entrants, especialitats de muntanya, brasa, pasta, postres casolanes, creps i gofres, i una carta de vins del Llenguadoc a la Rioja.",
       cta: "Tota la carta",
       boissons: "Carta de begudes",
     },
@@ -204,7 +204,7 @@ export const dict = {
       points: [
         "Restaurante de montaña en la avenida d’Encamp 39, en el Pas de la Casa, a pie de las pistas de Grandvalira.",
         "Raclettes (clásica o Morbier), fondue saboyana servida en pan, Mont d’Or, carnes y pescados a la brasa Josper, pasta y postres caseros.",
-        "Abierto de 12:00 a 15:00 y de 18:00 a 23:00 entre semana, de 11:00 a 23:00 sábado y domingo — reapertura el viernes 4 de diciembre de 2026. Reservas: +376 855 436.",
+        "Abierto de 12:00 a 15:00 y de 18:00 a 23:00 entre semana, de 11:00 a 23:00 sábado y domingo. Reapertura el viernes 4 de diciembre de 2026. Reservas: +376 855 436.",
       ],
     },
     specialites: {
@@ -225,7 +225,7 @@ export const dict = {
     cartePreview: {
       kicker: "La carta",
       titre: "Generosa, de mediodía a noche",
-      texte: "Entrantes, especialidades de montaña, brasa, pasta, postres caseros, crepes y gofres — y una carta de vinos del Languedoc a la Rioja.",
+      texte: "Entrantes, especialidades de montaña, brasa, pasta, postres caseros, crepes y gofres, y una carta de vinos del Languedoc a la Rioja.",
       cta: "Toda la carta",
       boissons: "Carta de bebidas",
     },
@@ -288,7 +288,7 @@ export const dict = {
       points: [
         "Mountain restaurant at 39 avenue d’Encamp, Pas de la Casa, at the foot of the Grandvalira slopes.",
         "Raclette (classic or Morbier), Savoyard fondue served in a bread bowl, Mont d’Or, Josper-grilled meats and fish, pasta, homemade desserts.",
-        "Open 12–3 pm and 6–11 pm Monday to Friday, 11 am – 11 pm Saturday and Sunday — reopening Friday 4 December 2026. Bookings: +376 855 436.",
+        "Open 12–3 pm and 6–11 pm Monday to Friday, 11 am – 11 pm Saturday and Sunday. Reopening Friday 4 December 2026. Bookings: +376 855 436.",
       ],
     },
     specialites: {
@@ -309,7 +309,7 @@ export const dict = {
     cartePreview: {
       kicker: "The menu",
       titre: "Generous, from lunch to dinner",
-      texte: "Starters, mountain specialities, grill, pasta, homemade desserts, crêpes and waffles — plus a wine list from Languedoc to Rioja.",
+      texte: "Starters, mountain specialities, grill, pasta, homemade desserts, crêpes and waffles, plus a wine list from Languedoc to Rioja.",
       cta: "Full menu",
       boissons: "Drinks menu",
     },
