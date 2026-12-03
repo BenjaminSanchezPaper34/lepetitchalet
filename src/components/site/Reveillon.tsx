@@ -21,18 +21,22 @@ export default function Reveillon({ locale, variante = "accueil" }: { locale: Lo
 function ReveillonAccueil({ locale }: { locale: Locale }) {
   return (
     <section id="reveillon" aria-labelledby="reveillon-titre" className="bg-creme px-5 pt-16 sm:px-8 sm:pt-24">
-      <div className="mx-auto max-w-3xl rounded-3xl bg-bois px-6 py-10 text-creme shadow-[var(--shadow-bois)] sm:px-12 sm:py-12" data-reveal>
+      <div className="mx-auto max-w-6xl rounded-3xl bg-bois px-6 py-10 text-creme shadow-[var(--shadow-bois)] sm:px-12 sm:py-12 lg:flex lg:items-center lg:justify-between lg:gap-12" data-reveal>
+        <div>
         <p className="kicker flex items-center gap-2 !text-creme/80"><PartyPopper aria-hidden="true" className="h-4 w-4" />{r.kicker[locale]}</p>
         <h2 id="reveillon-titre" className="titre-section mt-3 !text-creme">{r.titre[locale]}</h2>
         <p className="mt-3 text-lg font-semibold">{r.accroche[locale]}</p>
-        <div className="mt-6 flex flex-wrap gap-3">
+        <p className="mt-5 flex items-center gap-2 text-base"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]}&nbsp;«&nbsp;{r.groupe}&nbsp;»</p>
+        </div>
+        <div className="shrink-0 lg:max-w-md">
+        <div className="mt-6 flex flex-wrap gap-3 lg:mt-0">
           <p className="rounded-2xl bg-creme/10 px-4 py-2"><span className="text-2xl tabular-nums">{formatPrix(r.prix, locale)}</span> <span className="text-sm text-creme/80">{r.horsBoissons[locale]}</span></p>
           <p className="rounded-2xl bg-creme/10 px-4 py-2"><span className="text-2xl tabular-nums">{formatPrix(r.prixEnfant, locale)}</span> <span className="text-sm text-creme/80">{r.enfant[locale]}</span></p>
         </div>
-        <p className="mt-5 flex items-center gap-2 text-base"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]}&nbsp;«&nbsp;{r.groupe}&nbsp;»</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <a href={site.whatsappAvecMessage(r.message[locale])} target="_blank" rel="noopener" data-track="whatsapp" className="btn bg-creme text-bois hover:bg-white">{r.reserver[locale]}</a>
           <Link href={`${routes[locale].carte}#reveillon`} className="btn btn-ligne text-creme hover:bg-creme hover:text-bois">{r.voirMenu[locale]}</Link>
+        </div>
         </div>
       </div>
     </section>
