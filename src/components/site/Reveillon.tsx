@@ -10,7 +10,7 @@ export default function Reveillon({ locale, variante = "accueil" }: { locale: Lo
   if (!reveillonVisible()) return null;
   const r = reveillon;
   return (
-    <section id="reveillon" aria-labelledby="reveillon-titre" className={variante === "accueil" ? "bg-creme px-5 pt-16 sm:px-8 sm:pt-24" : ""}>
+    <section id="reveillon" aria-labelledby="reveillon-titre" className={variante === "accueil" ? "bg-creme px-5 pt-16 sm:px-8 sm:pt-24" : "scroll-mt-[calc(var(--h-entete)+4.75rem)]"}>
       <div className="mx-auto max-w-3xl rounded-3xl bg-bois px-6 py-10 text-creme shadow-[var(--shadow-bois)] sm:px-12 sm:py-12" data-reveal>
         <p className="kicker flex items-center gap-2 !text-creme/80"><PartyPopper aria-hidden="true" className="h-4 w-4" />{r.kicker[locale]}</p>
         <h2 id="reveillon-titre" className="titre-section mt-3 !text-creme">{r.titre[locale]}</h2>
