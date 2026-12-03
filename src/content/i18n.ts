@@ -26,15 +26,15 @@ export const dict = {
     hero: {
       kicker: "Restaurant de montagne · Pas de la Case, Andorre",
       titre: "Raclette, fondue et grill Josper au pied des pistes",
-      sous: "Une vraie table de montagne au Pas de la Case. On vous accueille dès le vendredi 4 décembre 2026.",
-      sousOuvert: "Une vraie table de montagne au Pas de la Case, au pied des pistes de Grandvalira.",
+      sous: "Notre deuxième saison au Pas de la Case commence le vendredi 4 décembre. Ravis de vous retrouver, et de rencontrer ceux qui viennent pour la première fois.",
+      sousOuvert: "Notre deuxième saison au Pas de la Case, au pied des pistes de Grandvalira. Ravis de vous accueillir à nouveau.",
       cta: "Réserver sur WhatsApp",
       carte: "Voir la carte",
     },
     essentiel: {
       titre: "L’essentiel",
       points: [
-        "Restaurant de montagne au 39 avenue d’Encamp, au Pas de la Case, au pied des pistes de Grandvalira.",
+        "Restaurant de montagne au 39 avenue d’Encamp, au Pas de la Case, au pied des pistes de Grandvalira. Deuxième saison du restaurant en 2026-2027.",
         "Raclettes (classique ou Morbier), fondue savoyarde servie dans le pain, Mont d’Or, viandes et poissons au grill Josper, pâtes, desserts maison.",
         "Ouvert de 12 h à 15 h et de 18 h à 23 h en semaine, de 11 h à 23 h le samedi et le dimanche. Réouverture le vendredi 4 décembre 2026. Réservations au +376 855 436.",
       ],
@@ -110,15 +110,15 @@ export const dict = {
     hero: {
       kicker: "Restaurant de muntanya · Pas de la Casa, Andorra",
       titre: "Raclette, fondue i brasa Josper a peu de pistes",
-      sous: "Una autèntica taula de muntanya al Pas de la Casa. Us esperem a partir del divendres 4 de desembre de 2026.",
-      sousOuvert: "Una autèntica taula de muntanya al Pas de la Casa, a peu de les pistes de Grandvalira.",
+      sous: "La nostra segona temporada al Pas de la Casa comença el divendres 4 de desembre. Contents de retrobar-vos, i de conèixer els que vénen per primera vegada.",
+      sousOuvert: "La nostra segona temporada al Pas de la Casa, a peu de les pistes de Grandvalira. Contents de tornar-vos a acollir.",
       cta: "Reservar per WhatsApp",
       carte: "Veure la carta",
     },
     essentiel: {
       titre: "L’essencial",
       points: [
-        "Restaurant de muntanya a l’avinguda d’Encamp 39, al Pas de la Casa, a peu de les pistes de Grandvalira.",
+        "Restaurant de muntanya a l’avinguda d’Encamp 39, al Pas de la Casa, a peu de les pistes de Grandvalira. Segona temporada del restaurant el 2026-2027.",
         "Raclettes (clàssica o Morbier), fondue savoiana servida en pa, Mont d’Or, carns i peixos a la brasa Josper, pasta i postres casolanes.",
         "Obert de 12.00 a 15.00 h i de 18.00 a 23.00 h de dilluns a divendres, d’11.00 a 23.00 h dissabte i diumenge. Reobertura el divendres 4 de desembre de 2026. Reserves: +376 855 436.",
       ],
@@ -194,15 +194,15 @@ export const dict = {
     hero: {
       kicker: "Restaurante de montaña · Pas de la Casa, Andorra",
       titre: "Raclette, fondue y brasa Josper a pie de pistas",
-      sous: "Una auténtica mesa de montaña en el Pas de la Casa. Le esperamos a partir del viernes 4 de diciembre de 2026.",
-      sousOuvert: "Una auténtica mesa de montaña en el Pas de la Casa, a pie de las pistas de Grandvalira.",
+      sous: "Nuestra segunda temporada en el Pas de la Casa empieza el viernes 4 de diciembre. Encantados de volver a veros, y de conocer a quienes vienen por primera vez.",
+      sousOuvert: "Nuestra segunda temporada en el Pas de la Casa, a pie de las pistas de Grandvalira. Encantados de recibiros de nuevo.",
       cta: "Reservar por WhatsApp",
       carte: "Ver la carta",
     },
     essentiel: {
       titre: "Lo esencial",
       points: [
-        "Restaurante de montaña en la avenida d’Encamp 39, en el Pas de la Casa, a pie de las pistas de Grandvalira.",
+        "Restaurante de montaña en la avenida d’Encamp 39, en el Pas de la Casa, a pie de las pistas de Grandvalira. Segunda temporada del restaurante en 2026-2027.",
         "Raclettes (clásica o Morbier), fondue saboyana servida en pan, Mont d’Or, carnes y pescados a la brasa Josper, pasta y postres caseros.",
         "Abierto de 12:00 a 15:00 y de 18:00 a 23:00 entre semana, de 11:00 a 23:00 sábado y domingo. Reapertura el viernes 4 de diciembre de 2026. Reservas: +376 855 436.",
       ],
@@ -278,15 +278,15 @@ export const dict = {
     hero: {
       kicker: "Mountain restaurant · Pas de la Casa, Andorra",
       titre: "Raclette, fondue and Josper grill at the foot of the slopes",
-      sous: "A true mountain table in Pas de la Casa. We welcome you from Friday 4 December 2026.",
-      sousOuvert: "A true mountain table in Pas de la Casa, at the foot of the Grandvalira slopes.",
+      sous: "Our second season in Pas de la Casa starts on Friday 4 December. We look forward to seeing you again, and to meeting those coming for the first time.",
+      sousOuvert: "Our second season in Pas de la Casa, at the foot of the Grandvalira slopes. Delighted to welcome you back.",
       cta: "Book on WhatsApp",
       carte: "See the menu",
     },
     essentiel: {
       titre: "At a glance",
       points: [
-        "Mountain restaurant at 39 avenue d’Encamp, Pas de la Casa, at the foot of the Grandvalira slopes.",
+        "Mountain restaurant at 39 avenue d’Encamp, Pas de la Casa, at the foot of the Grandvalira slopes. The restaurant’s second season in 2026-2027.",
         "Raclette (classic or Morbier), Savoyard fondue served in a bread bowl, Mont d’Or, Josper-grilled meats and fish, pasta, homemade desserts.",
         "Open 12–3 pm and 6–11 pm Monday to Friday, 11 am – 11 pm Saturday and Sunday. Reopening Friday 4 December 2026. Bookings: +376 855 436.",
       ],
