@@ -1,14 +1,18 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 /**
  * Lenis + GSAP ScrollTrigger, chargés après le premier rendu (hors chemin critique).
  * - Reveals : tout [data-reveal] monte de 40 px en fondu, stagger sur [data-reveal-group].
  * - Parallaxe : [data-parallax] glisse doucement.
  * Tout est coupé en prefers-reduced-motion.
+ * Relancé à chaque changement de page (navigation sans rechargement) : sinon les blocs
+ * [data-reveal] de la nouvelle page restaient invisibles jusqu'au rafraîchissement (corrigé le 03/12/2026).
  */
 export default function SmoothScroll() {
+  const pathname = usePathname();
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let cleanup = () => {};
@@ -54,11 +58,14 @@ export default function SmoothScroll() {
         });
       });
 
+      // Mise en page finale (polices, images) : recalcul des déclencheurs
+      requestAnimationFrame(() => ScrollTrigger.refresh());
+
       cleanup = () => { ctx.revert(); gsap.ticker.remove(tick); lenis.destroy(); };
     })();
 
     return () => { cancelled = true; cleanup(); };
-  }, []);
+  }, [pathname]);
 
   return null;
 }

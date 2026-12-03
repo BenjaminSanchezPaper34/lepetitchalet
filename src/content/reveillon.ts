@@ -16,6 +16,7 @@ export const reveillon = {
   titre: { fr: "Menu du 31 décembre", ca: "Menú de Cap d’Any", es: "Menú de Nochevieja", en: "New Year’s Eve menu" } as T,
   kicker: { fr: "Réveillon de la Saint-Sylvestre", ca: "Revetlla de Cap d’Any", es: "Cena de Nochevieja", en: "New Year’s Eve dinner" } as T,
   accroche: { fr: "Les réservations sont ouvertes : réservez votre table dès maintenant.", ca: "Les reserves ja són obertes: reserveu la vostra taula ara mateix.", es: "Las reservas ya están abiertas: reserve su mesa desde ahora.", en: "Bookings are now open: reserve your table today." } as T,
+  menuAdulte: { fr: "Menu du réveillon", ca: "Menú de Cap d’Any", es: "Menú de Nochevieja", en: "New Year’s Eve menu" } as T,
   voirMenu: { fr: "Voir le menu complet", ca: "Veure el menú complet", es: "Ver el menú completo", en: "See the full menu" } as T,
   horsBoissons: { fr: "hors vin et boissons", ca: "sense begudes", es: "bebidas no incluidas", en: "excluding wine and drinks" } as T,
   enfant: { fr: "menu enfant", ca: "menú infantil", es: "menú infantil", en: "children’s menu" } as T,
