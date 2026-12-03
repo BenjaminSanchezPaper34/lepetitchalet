@@ -3,6 +3,7 @@ import { boissons, carte, formatPrix, nomPlat, type Rubrique } from "@/content/m
 import { BookOpenCheck } from "lucide-react";
 import OngletsCarte from "./OngletsCarte";
 import Reveillon from "@/components/site/Reveillon";
+import { reveillon, reveillonVisible } from "@/content/reveillon";
 
 function Prix({ prix, locale }: { prix: Rubrique["plats"][number]["prix"]; locale: Locale }) {
   if (typeof prix === "number") return <span className="whitespace-nowrap text-xl text-bois tabular-nums">{formatPrix(prix, locale)}</span>;
@@ -52,7 +53,9 @@ function Allergenes({ texte }: { texte: string }) {
 
 export default function CarteView({ locale }: { locale: Locale }) {
   const t = dict[locale].carte;
-  const tout = [...carte, { id: "boissons", titre: { fr: t.boissonsTitre, ca: t.boissonsTitre, es: t.boissonsTitre, en: t.boissonsTitre } } as const];
+  // Onglet « Réveillon » en tête, seulement pendant la période d'affichage du menu du 31
+  const ongletReveillon = reveillonVisible() ? [{ id: "reveillon", titre: reveillon.onglet }] : [];
+  const tout = [...ongletReveillon, ...carte, { id: "boissons", titre: { fr: t.boissonsTitre, ca: t.boissonsTitre, es: t.boissonsTitre, en: t.boissonsTitre } } as const];
   return (
     <>
       {/* Barre de catégories collante : défilement horizontal au doigt, au trackpad et par flèches */}
