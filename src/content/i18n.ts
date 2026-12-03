@@ -34,7 +34,7 @@ export const dict = {
     essentiel: {
       titre: "L’essentiel",
       points: [
-        "Restaurant de montagne au 39 avenue d’Encamp, au Pas de la Case, au pied des pistes de Grandvalira. Deuxième saison du restaurant en 2026-2027.",
+        "Restaurant de montagne au 39 avenue d’Encamp, au Pas de la Case, au pied des pistes de Grandvalira. Deuxième saison du restaurant en 2026-2027. Parking public payant juste à côté.",
         "Raclettes (classique ou Morbier), fondue savoyarde servie dans le pain, Mont d’Or, viandes et poissons au grill Josper, pâtes, desserts maison.",
         "Ouvert de 12 h à 15 h et de 18 h à 23 h en semaine, de 11 h à 23 h le samedi et le dimanche. Réouverture le vendredi 4 décembre 2026. Réservations au +376 855 436.",
       ],
@@ -79,7 +79,7 @@ export const dict = {
       whatsappMessage: "Bonjour, je souhaite réserver une table au Petit Chalet.\nNombre de personnes : \nDate : \nHeure : \nNom : ",
       whatsapp: "WhatsApp",
       wifi: "Wi-Fi gratuit", wifiReseau: "Réseau", wifiMdp: "Mot de passe", wifiCopier: "Copier le mot de passe", wifiCopie: "Mot de passe copié",
-      acces: "Au centre du Pas de la Case, à deux pas des pistes de Grandvalira et de la frontière française.",
+      acces: "Au centre du Pas de la Case, à deux pas des pistes de Grandvalira et de la frontière française. Parking public payant en plein air juste à côté du restaurant (Parkia Abelletes), ouvert 24 h/24.",
     },
     partenaires: {
       kicker: "Nos partenaires",
@@ -118,7 +118,7 @@ export const dict = {
     essentiel: {
       titre: "L’essencial",
       points: [
-        "Restaurant de muntanya a l’avinguda d’Encamp 39, al Pas de la Casa, a peu de les pistes de Grandvalira. Segona temporada del restaurant el 2026-2027.",
+        "Restaurant de muntanya a l’avinguda d’Encamp 39, al Pas de la Casa, a peu de les pistes de Grandvalira. Segona temporada del restaurant el 2026-2027. Aparcament públic de pagament just al costat.",
         "Raclettes (clàssica o Morbier), fondue savoiana servida en pa, Mont d’Or, carns i peixos a la brasa Josper, pasta i postres casolanes.",
         "Obert de 12.00 a 15.00 h i de 18.00 a 23.00 h de dilluns a divendres, d’11.00 a 23.00 h dissabte i diumenge. Reobertura el divendres 4 de desembre de 2026. Reserves: +376 855 436.",
       ],
@@ -163,7 +163,7 @@ export const dict = {
       whatsappMessage: "Hola, voldria reservar una taula a Le Petit Chalet.\nNombre de persones: \nData: \nHora: \nNom: ",
       whatsapp: "WhatsApp",
       wifi: "Wi-Fi gratuït", wifiReseau: "Xarxa", wifiMdp: "Contrasenya", wifiCopier: "Copiar la contrasenya", wifiCopie: "Contrasenya copiada",
-      acces: "Al centre del Pas de la Casa, a dos passos de les pistes de Grandvalira i de la frontera francesa.",
+      acces: "Al centre del Pas de la Casa, a dos passos de les pistes de Grandvalira i de la frontera francesa. Aparcament públic de pagament a l’aire lliure just al costat del restaurant (Parkia Abelletes), obert 24 h/24.",
     },
     partenaires: {
       kicker: "Els nostres socis",
@@ -202,7 +202,7 @@ export const dict = {
     essentiel: {
       titre: "Lo esencial",
       points: [
-        "Restaurante de montaña en la avenida d’Encamp 39, en el Pas de la Casa, a pie de las pistas de Grandvalira. Segunda temporada del restaurante en 2026-2027.",
+        "Restaurante de montaña en la avenida d’Encamp 39, en el Pas de la Casa, a pie de las pistas de Grandvalira. Segunda temporada del restaurante en 2026-2027. Aparcamiento público de pago justo al lado.",
         "Raclettes (clásica o Morbier), fondue saboyana servida en pan, Mont d’Or, carnes y pescados a la brasa Josper, pasta y postres caseros.",
         "Abierto de 12:00 a 15:00 y de 18:00 a 23:00 entre semana, de 11:00 a 23:00 sábado y domingo. Reapertura el viernes 4 de diciembre de 2026. Reservas: +376 855 436.",
       ],
@@ -247,7 +247,7 @@ export const dict = {
       whatsappMessage: "Hola, quisiera reservar una mesa en Le Petit Chalet.\nNúmero de personas: \nFecha: \nHora: \nNombre: ",
       whatsapp: "WhatsApp",
       wifi: "Wi-Fi gratis", wifiReseau: "Red", wifiMdp: "Contraseña", wifiCopier: "Copiar la contraseña", wifiCopie: "Contraseña copiada",
-      acces: "En el centro del Pas de la Casa, a dos pasos de las pistas de Grandvalira y de la frontera francesa.",
+      acces: "En el centro del Pas de la Casa, a dos pasos de las pistas de Grandvalira y de la frontera francesa. Aparcamiento público de pago al aire libre justo al lado del restaurante (Parkia Abelletes), abierto 24 h/24.",
     },
     partenaires: {
       kicker: "Nuestros socios",
@@ -286,7 +286,7 @@ export const dict = {
     essentiel: {
       titre: "At a glance",
       points: [
-        "Mountain restaurant at 39 avenue d’Encamp, Pas de la Casa, at the foot of the Grandvalira slopes. The restaurant’s second season in 2026-2027.",
+        "Mountain restaurant at 39 avenue d’Encamp, Pas de la Casa, at the foot of the Grandvalira slopes. The restaurant’s second season in 2026-2027. Paid public car park right next door.",
         "Raclette (classic or Morbier), Savoyard fondue served in a bread bowl, Mont d’Or, Josper-grilled meats and fish, pasta, homemade desserts.",
         "Open 12–3 pm and 6–11 pm Monday to Friday, 11 am – 11 pm Saturday and Sunday. Reopening Friday 4 December 2026. Bookings: +376 855 436.",
       ],
@@ -331,7 +331,7 @@ export const dict = {
       whatsappMessage: "Hello, I’d like to book a table at Le Petit Chalet.\nNumber of people: \nDate: \nTime: \nName: ",
       whatsapp: "WhatsApp",
       wifi: "Free Wi-Fi", wifiReseau: "Network", wifiMdp: "Password", wifiCopier: "Copy the password", wifiCopie: "Password copied",
-      acces: "In the centre of Pas de la Casa, a short walk from the Grandvalira slopes and the French border.",
+      acces: "In the centre of Pas de la Casa, a short walk from the Grandvalira slopes and the French border. Paid open-air public car park right next to the restaurant (Parkia Abelletes), open 24/7.",
     },
     partenaires: {
       kicker: "Our partners",
