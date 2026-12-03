@@ -26,7 +26,7 @@ function ReveillonAccueil({ locale }: { locale: Locale }) {
       <div className="mx-auto grid max-w-6xl items-center gap-8 rounded-3xl bg-bois px-6 py-10 text-creme shadow-[var(--shadow-bois)] sm:px-12 sm:py-12 lg:grid-cols-[1fr_20rem] lg:gap-12" data-reveal>
         <div>
           <p className="kicker flex items-center gap-2 !text-creme/80"><PartyPopper aria-hidden="true" className="h-4 w-4" />{r.kicker[locale]}</p>
-          <h2 id="reveillon-titre" className="titre-section mt-3 !text-creme lg:!text-[clamp(3rem,4.6vw,4.25rem)] lg:whitespace-nowrap">{r.titre[locale]}</h2>
+          <h2 id="reveillon-titre" className="titre-section mt-3 !text-creme lg:!text-[clamp(3rem,5.6vw,5rem)] lg:whitespace-nowrap">{r.titre[locale]}</h2>
           <p className="mt-4 text-lg font-semibold">{r.accroche[locale]}</p>
           <p className="mt-4 flex items-center gap-2 text-base text-creme/90"><Music aria-hidden="true" className="h-4 w-4 shrink-0" />{r.musique[locale]}&nbsp;«&nbsp;{r.groupe}&nbsp;»</p>
         </div>
