@@ -6,6 +6,7 @@ import { avantOuverture } from "@/lib/saison";
 import HeroVideo from "./HeroVideo";
 import Horaires from "./Horaires";
 import WifiBouton from "./WifiBouton";
+import Meteo from "./Meteo";
 import { MessageCircle } from "lucide-react";
 import posterDesktop from "../../../public/video/hero-poster.webp";
 import posterPhone from "../../../public/video/hero-poster-phone.webp";
@@ -39,6 +40,8 @@ export default function Hero({ locale }: { locale: Locale }) {
 
       {/* Textes en blanc pur sur la vidéo (demande de Benjamin, 24/10/2026) : seule exception au « jamais de blanc pur » */}
       <div data-fade-out className="mx-auto w-full max-w-6xl px-5 pt-44 pb-12 sm:px-8 sm:pb-20">
+        {/* Météo du jour au pied des pistes : la neige est l'argument n° 1 */}
+        <Meteo locale={locale} className="mb-6" />
         <p className="kicker !text-white [text-shadow:0_1px_10px_rgb(0_0_0/0.75)]">{t.hero.kicker}</p>
         <h1 className="mt-3 max-w-4xl font-display text-white [text-shadow:0_2px_24px_rgb(0_0_0/0.55)] text-[clamp(3rem,11vw,7.5rem)] leading-[0.9] uppercase">
           {t.hero.titre}
