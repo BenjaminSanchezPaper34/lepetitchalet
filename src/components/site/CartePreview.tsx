@@ -20,7 +20,7 @@ export default function CartePreview({ locale }: { locale: Locale }) {
             <Link href={`${routes[locale].carte}#boissons`} className="btn btn-ligne text-bois hover:bg-bois hover:text-creme">{t.boissons}</Link>
           </div>
         </div>
-        <ul className="divide-y divide-bois/15 border-y border-bois/15" data-reveal>
+        <ul className="space-y-1" data-reveal>
           {plats.map((p) => (
             <li key={p.nom} className="flex items-baseline gap-4 py-4">
               <span className="font-semibold">{nomPlat(p, locale)}</span>
