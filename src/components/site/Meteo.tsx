@@ -34,7 +34,7 @@ const libelles: Record<Ciel, Record<Locale, string>> = {
 };
 
 const textes = {
-  titre: { fr: "Au pied des pistes", ca: "Al peu de les pistes", es: "A pie de pistas", en: "At the foot of the slopes" },
+  titre: { fr: "En ce moment", ca: "Ara mateix", es: "Ahora mismo", en: "Right now" },
   sol: { fr: "de neige au sol", ca: "de neu a terra", es: "de nieve", en: "of snow on the ground" },
   frais: { fr: "en 24 h", ca: "en 24 h", es: "en 24 h", en: "in 24 h" },
 };
