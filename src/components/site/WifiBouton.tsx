@@ -6,6 +6,8 @@ import { Check, Copy, Wifi } from "lucide-react";
 /**
  * Bouton « copier le mot de passe » du Wi-Fi : aucun site ne peut connecter un téléphone au réseau,
  * on facilite donc le collage dans les réglages. Le QR code imprimé sur les tables fait la connexion directe.
+ * Masqué sur desktop (≥ 1024 px, décision du 04/12/2026) : on ne se connecte au Wi-Fi du restaurant
+ * que depuis son téléphone ; le mot de passe reste affiché en clair dans le bloc Infos.
  */
 export default function WifiBouton({
   motDePasse,
@@ -33,7 +35,7 @@ export default function WifiBouton({
     }
   };
   return (
-    <button type="button" onClick={copier} aria-live="polite" className={className}>
+    <button type="button" onClick={copier} aria-live="polite" className={`${className} lg:hidden`}>
       {copie ? <Check aria-hidden="true" className="h-4 w-4" /> : <Icone aria-hidden="true" className="h-4 w-4" />}
       {copie ? libelleCopie : libelle}
     </button>
