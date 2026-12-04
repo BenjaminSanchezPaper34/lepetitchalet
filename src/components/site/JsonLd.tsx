@@ -2,6 +2,7 @@ import { routes, type Locale } from "@/content/i18n";
 import { carte, nomPlat } from "@/content/menu";
 import { site } from "@/content/site";
 import { avantOuverture } from "@/lib/saison";
+import { reveillon } from "@/content/reveillon";
 
 function Script({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
@@ -94,6 +95,56 @@ export function BreadcrumbLd({ items }: { items: { name: string; path: string }[
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, item: site.url + it.path })),
+      }}
+    />
+  );
+}
+
+/**
+ * Réveillon du 31 décembre en Event schema.org (résultats « événements » de Google, réponses des IA).
+ * Rendu par le composant Reveillon, donc seulement pendant sa période d'affichage.
+ * Pas d'heure de début : elle n'est pas fixée, on ne l'invente pas (la date seule est valide).
+ */
+export function ReveillonLd({ locale }: { locale: Locale }) {
+  const u = site.url;
+  const r = reveillon;
+  const page = `${u}${routes[locale].carte}#reveillon`;
+  const offre = (nom: string, prix: number) => ({
+    "@type": "Offer",
+    name: nom,
+    price: prix,
+    priceCurrency: "EUR",
+    availability: "https://schema.org/InStock",
+    validFrom: r.debut,
+    url: page,
+  });
+  return (
+    <Script
+      data={{
+        "@context": "https://schema.org",
+        "@type": "Event",
+        name: `${r.titre[locale]} · ${site.nom}`,
+        description: `${r.kicker[locale]}. ${r.accroche[locale]} ${r.musique[locale]} ${locale === "en" ? `“${r.groupe}”` : `«\u00a0${r.groupe}\u00a0»`}.`,
+        startDate: r.fin,
+        eventStatus: "https://schema.org/EventScheduled",
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        inLanguage: locale,
+        url: page,
+        image: [`${u}/images/og-lepetitchalet.jpg`],
+        location: {
+          "@type": "Place",
+          name: site.nom,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: site.adresse.rue,
+            postalCode: site.adresse.cp,
+            addressLocality: site.adresse.ville,
+            addressCountry: "AD",
+          },
+        },
+        organizer: { "@type": "Restaurant", "@id": `${u}/#restaurant`, name: site.nom, url: u },
+        performer: { "@type": "MusicGroup", name: r.groupe },
+        offers: [offre(r.menuAdulte[locale], r.prix), offre(r.enfant[locale], r.prixEnfant)],
       }}
     />
   );

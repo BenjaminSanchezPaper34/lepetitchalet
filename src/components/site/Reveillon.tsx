@@ -4,6 +4,7 @@ import { routes, type Locale } from "@/content/i18n";
 import { reveillon, reveillonVisible } from "@/content/reveillon";
 import { site } from "@/content/site";
 import { formatPrix } from "@/content/menu";
+import { ReveillonLd } from "./JsonLd";
 
 const r = reveillon;
 
@@ -18,7 +19,12 @@ const groupe = (locale: Locale) => (locale === "en" ? `“${r.groupe}”` : `«\
  */
 export default function Reveillon({ locale, variante = "accueil" }: { locale: Locale; variante?: "accueil" | "carte" }) {
   if (!reveillonVisible()) return null;
-  return variante === "carte" ? <ReveillonCarte locale={locale} /> : <ReveillonAccueil locale={locale} />;
+  return (
+    <>
+      <ReveillonLd locale={locale} />
+      {variante === "carte" ? <ReveillonCarte locale={locale} /> : <ReveillonAccueil locale={locale} />}
+    </>
+  );
 }
 
 function ReveillonAccueil({ locale }: { locale: Locale }) {
