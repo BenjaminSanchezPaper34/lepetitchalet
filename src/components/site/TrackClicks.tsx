@@ -7,7 +7,7 @@ import { track } from "@vercel/analytics";
 const regles: [RegExp, string][] = [
   [/^tel:/i, "tel"],
   [/wa\.me/i, "whatsapp"],
-  [/maps\.google|maps\.apple|waze\.com/i, "itineraire"],
+  [/^geo:|maps\.google|maps\.apple|waze\.com/i, "itineraire"],
   [/g\.page|tripadvisor/i, "avis"],
   [/instagram\.com/i, "instagram"],
   [/facebook\.com/i, "facebook"],

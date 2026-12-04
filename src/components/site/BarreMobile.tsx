@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { BookOpen, MapPin, MessageCircle, Phone } from "lucide-react";
+import { site } from "@/content/site";
 
 type Action = { href: string; label: string; icone: "carte" | "itineraire" | "whatsapp" | "tel"; externe?: boolean };
 
@@ -11,10 +12,20 @@ const ICONES = { carte: BookOpen, itineraire: MapPin, whatsapp: MessageCircle, t
  * Dock d'actions mobile, sous le pouce : la carte, l'itinéraire, l'appel, et WhatsApp en action principale
  * (message de réservation pré-rempli, sans coût d'appel international pour les vacanciers).
  * Sur l'accueil, apparaît une fois le hero dépassé (le hero a ses propres boutons) ;
- * ailleurs, visible d'emblée. Jamais au-delà de 768 px (le bouton Réserver de l'en-tête prend le relais). Safe area bas respectée (barre d'accueil iPhone).
+ * ailleurs, visible d'emblée.
+ * Itinéraire : l'appli de cartes du téléphone. iPhone/iPad → fiche Apple Plans du restaurant ;
+ * Android → lien geo: (appli de cartes par défaut de l'utilisateur, ou choix) ; sinon Google Maps.
+ * Aucun site ne peut lire le « GPS par défaut » des réglages : on se fie au système (décision du 04/12/2026). Jamais au-delà de 768 px (le bouton Réserver de l'en-tête prend le relais). Safe area bas respectée (barre d'accueil iPhone).
  */
 export default function BarreMobile({ actions, toujours = false }: { actions: Action[]; toujours?: boolean }) {
   const [visible, setVisible] = useState(false);
+  const [systeme, setSysteme] = useState<"ios" | "android" | "autre">("autre");
+  useEffect(() => {
+    const ua = navigator.userAgent;
+    // iPadOS se présente comme un Mac : on le reconnaît à l'écran tactile
+    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) setSysteme("ios");
+    else if (/Android/.test(ua)) setSysteme("android");
+  }, []);
   useEffect(() => {
     const seuil = () => setVisible(toujours || window.scrollY > window.innerHeight * 0.6);
     seuil();
@@ -34,11 +45,18 @@ export default function BarreMobile({ actions, toujours = false }: { actions: Ac
         {actions.map((a) => {
           const Icone = ICONES[a.icone];
           const principal = a.icone === "whatsapp";
+          let href = a.href;
+          let externe = a.externe;
+          if (a.icone === "itineraire" && systeme === "ios") href = site.liens.applePlans;
+          if (a.icone === "itineraire" && systeme === "android") {
+            href = site.liens.geo;
+            externe = false; // un geo: ouvert dans un nouvel onglet laisserait un onglet vide
+          }
           return (
             <li key={a.href} className={principal ? "flex-[1.6]" : "flex-1"}>
               <a
-                href={a.href}
-                {...(a.externe ? { target: "_blank", rel: "noopener" } : {})}
+                href={href}
+                {...(externe ? { target: "_blank", rel: "noopener" } : {})}
                 tabIndex={visible ? undefined : -1}
                 className={`flex h-full min-h-12 items-center justify-center rounded-[0.875rem] font-semibold transition-[transform,background-color] duration-200 active:scale-95 ${
                   principal
