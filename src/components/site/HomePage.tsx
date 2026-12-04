@@ -7,6 +7,7 @@ import Specialites from "./Specialites";
 import Grill from "./Grill";
 import CartePreview from "./CartePreview";
 import Avis from "./Avis";
+import Instagram from "./Instagram";
 import Infos from "./Infos";
 import Partenaires from "./Partenaires";
 import Footer from "./Footer";
@@ -25,6 +26,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
         <Grill locale={locale} />
         <CartePreview locale={locale} />
         <Avis locale={locale} />
+        <Instagram locale={locale} />
         <Infos locale={locale} />
         <Partenaires locale={locale} />
       </main>

@@ -67,6 +67,13 @@ export const dict = {
       voir: "Lire tous les avis sur Google",
       laisser: "Laisser un avis",
     },
+    instagram: {
+      kicker: "Sur Instagram",
+      titre: "La vie du chalet",
+      suivre: "Suivre @petitchaletandorre",
+      voir: "Voir la publication sur Instagram",
+      video: "Vidéo",
+    },
     infos: {
       kicker: "Infos pratiques",
       titre: "Nous trouver",
@@ -150,6 +157,13 @@ export const dict = {
       titre: "4,8 sobre 5, 118 opinions a Google",
       voir: "Llegir totes les opinions a Google",
       laisser: "Deixar una opinió",
+    },
+    instagram: {
+      kicker: "A Instagram",
+      titre: "La vida del xalet",
+      suivre: "Segueix @petitchaletandorre",
+      voir: "Veure la publicació a Instagram",
+      video: "Vídeo",
     },
     infos: {
       kicker: "Informació pràctica",
@@ -235,6 +249,13 @@ export const dict = {
       voir: "Leer todas las opiniones en Google",
       laisser: "Dejar una opinión",
     },
+    instagram: {
+      kicker: "En Instagram",
+      titre: "La vida del chalet",
+      suivre: "Sigue a @petitchaletandorre",
+      voir: "Ver la publicación en Instagram",
+      video: "Vídeo",
+    },
     infos: {
       kicker: "Información práctica",
       titre: "Cómo llegar",
@@ -318,6 +339,13 @@ export const dict = {
       titre: "4.8 out of 5 from 118 Google reviews",
       voir: "Read all reviews on Google",
       laisser: "Leave a review",
+    },
+    instagram: {
+      kicker: "On Instagram",
+      titre: "Life at the chalet",
+      suivre: "Follow @petitchaletandorre",
+      voir: "View the post on Instagram",
+      video: "Video",
     },
     infos: {
       kicker: "Practical info",
