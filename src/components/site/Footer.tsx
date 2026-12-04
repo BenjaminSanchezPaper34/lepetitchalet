@@ -18,8 +18,8 @@ export default function Footer({ locale }: { locale: Locale }) {
           </address>
         </div>
         <div className="font-display text-4xl leading-tight">
-          <a href={site.tel.lien} className="block py-1 hover:text-braise">{site.tel.affiche}</a>
-          <a href={site.tel2.lien} className="block py-1 hover:text-braise">{site.tel2.affiche}</a>
+          <a href={site.tel.lien} className="block py-1 hover:text-braise">{site.tel.affiche}<span className="block font-sans text-sm text-creme/70">{t.infos.telFixe}</span></a>
+          <a href={site.tel2.lien} className="block py-1 hover:text-braise">{site.tel2.affiche}<span className="block font-sans text-sm text-creme/70">{t.infos.telPortable}</span></a>
           <Horaires texte={t.infos.horairesTexte} className="mt-2 block font-sans text-base text-creme/80" />
         </div>
         <div>

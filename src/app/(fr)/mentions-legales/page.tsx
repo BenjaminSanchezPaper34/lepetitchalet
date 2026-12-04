@@ -18,7 +18,7 @@ export default function Page() {
         (société à responsabilité limitée unipersonnelle de droit andorran), au capital de 3 000 €.<br />
         Inscrite au Registre de Societats Mercantils d’Andorre sous le n° 16601 (llibre S-252, foli 11-20).<br />
         Siège social : Avinguda d’Encamp n° 39, Edifici Frontera Blanca, Local 32, AD200 Pas de la Casa, Encamp, Andorre.<br />
-        Téléphone : <a href={site.tel.lien}>{site.tel.affiche}</a> · <a href={site.tel2.lien}>{site.tel2.affiche}</a><br />
+        Téléphone : <a href={site.tel.lien}>{site.tel.affiche}</a> (fixe) · <a href={site.tel2.lien}>{site.tel2.affiche}</a> (portable)<br />
         E-mail : <a href={`mailto:${site.email}`}>{site.email}</a>
       </p>
       <h2>Directeur de la publication</h2>
