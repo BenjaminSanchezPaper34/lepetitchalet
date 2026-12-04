@@ -8,19 +8,19 @@ const meta: Record<Page, Record<Locale, { title: string; description: string }>>
   home: {
     fr: {
       title: "Restaurant au Pas de la Case : Le Petit Chalet, raclette, fondue & grill Josper",
-      description: "Restaurant de montagne au Pas de la Case, au pied des pistes : raclettes, fondue savoyarde, grill Josper, cuisine maison. Ouverture le 4 décembre 2026.",
+      description: "Restaurant de montagne au Pas de la Case, au pied des pistes : raclettes, fondue savoyarde, grill Josper, cuisine maison. Ouvert pour la saison 2026-2027.",
     },
     ca: {
       title: "Restaurant al Pas de la Casa: Le Petit Chalet, raclette, fondue i brasa Josper",
-      description: "Restaurant de muntanya al Pas de la Casa, a peu de pistes: raclettes, fondue savoiana, brasa Josper, cuina casolana. Obertura el 4 de desembre de 2026.",
+      description: "Restaurant de muntanya al Pas de la Casa, a peu de pistes: raclettes, fondue savoiana, brasa Josper, cuina casolana. Obert per a la temporada 2026-2027.",
     },
     es: {
       title: "Restaurante en Pas de la Casa: Le Petit Chalet, raclette, fondue y brasa Josper",
-      description: "Restaurante de montaña en el Pas de la Casa, a pie de pistas: raclettes, fondue saboyana, brasa Josper, cocina casera. Apertura el 4 de diciembre de 2026.",
+      description: "Restaurante de montaña en el Pas de la Casa, a pie de pistas: raclettes, fondue saboyana, brasa Josper, cocina casera. Abierto en la temporada 2026-2027.",
     },
     en: {
       title: "Restaurant in Pas de la Casa: Le Petit Chalet, raclette, fondue & Josper grill",
-      description: "Mountain restaurant in Pas de la Casa, at the foot of the Grandvalira slopes: raclette, Savoyard fondue, Josper grill, homemade food. Opening 4 December 2026.",
+      description: "Mountain restaurant in Pas de la Casa, at the foot of the Grandvalira slopes: raclette, Savoyard fondue, Josper grill, homemade food. Open for the 2026-2027 season.",
     },
   },
   carte: {
