@@ -126,6 +126,8 @@ export function ReveillonLd({ locale }: { locale: Locale }) {
         name: `${r.titre[locale]} · ${site.nom}`,
         description: `${r.kicker[locale]}. ${r.accroche[locale]} ${r.musique[locale]} ${locale === "en" ? `“${r.groupe}”` : `«\u00a0${r.groupe}\u00a0»`}.`,
         startDate: r.fin,
+        // Fin le lendemain : la soirée du réveillon se prolonge après minuit (demandé par Search Console, 05/12)
+        endDate: "2027-01-01",
         eventStatus: "https://schema.org/EventScheduled",
         eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
         inLanguage: locale,
