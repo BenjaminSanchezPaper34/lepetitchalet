@@ -3,6 +3,7 @@ import Header from "./Header";
 import Hero from "./Hero";
 import Essentiel from "./Essentiel";
 import Reveillon from "./Reveillon";
+import FoieGras from "./FoieGras";
 import Specialites from "./Specialites";
 import Grill from "./Grill";
 import CartePreview from "./CartePreview";
@@ -21,6 +22,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
       <main>
         <Hero locale={locale} />
         <Reveillon locale={locale} />
+        <FoieGras locale={locale} />
         <Essentiel locale={locale} />
         <Specialites locale={locale} />
         <Grill locale={locale} />

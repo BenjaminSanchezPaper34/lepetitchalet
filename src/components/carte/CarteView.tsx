@@ -3,6 +3,7 @@ import { boissons, carte, formatPrix, nomPlat, type Rubrique } from "@/content/m
 import { BookOpenCheck } from "lucide-react";
 import OngletsCarte from "./OngletsCarte";
 import Reveillon from "@/components/site/Reveillon";
+import FoieGras from "@/components/site/FoieGras";
 import { reveillon, reveillonVisible } from "@/content/reveillon";
 
 function Prix({ prix, locale }: { prix: Rubrique["plats"][number]["prix"]; locale: Locale }) {
@@ -66,6 +67,7 @@ export default function CarteView({ locale }: { locale: Locale }) {
       <div className="mx-auto max-w-4xl space-y-16 px-5 py-14 sm:px-8 sm:py-20">
         <Allergenes texte={t.allergenes} />
         <Reveillon locale={locale} variante="carte" />
+        <FoieGras locale={locale} variante="carte" />
         {carte.map((r) => <Section key={r.id} r={r} locale={locale} />)}
 
         <div id="boissons" className="scroll-mt-[calc(var(--h-entete)+4.75rem)] space-y-16 border-t-4 border-double border-bois/30 pt-16">
