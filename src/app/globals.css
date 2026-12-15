@@ -105,7 +105,7 @@
 }
 
 /* Hauteur de l'en-tête fixe, mesurée en JS (HeaderFond) ; valeur de repli avant mesure */
-:root { --h-entete: 6.5rem; }
+:root { --h-entete: 6.5rem; color-scheme: only light; } /* clair assumé : bloque le mode sombre adaptatif de Safari */
 
 /* Barre d'actions mobile : la fin de page ne passe jamais dessous */
 @media (max-width: 767px) {
