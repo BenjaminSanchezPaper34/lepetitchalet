@@ -30,7 +30,7 @@ export default function Reveillon({ locale, variante = "accueil" }: { locale: Lo
 function ReveillonAccueil({ locale }: { locale: Locale }) {
   const enfant = `${r.enfant[locale].charAt(0).toUpperCase()}${r.enfant[locale].slice(1)}`;
   return (
-    <section id="reveillon" aria-labelledby="reveillon-titre" className="bg-creme px-5 pt-16 sm:px-8 sm:pt-24">
+    <section id="reveillon" aria-labelledby="reveillon-titre" className="bg-papier px-5 pt-16 sm:px-8 sm:pt-24">
       {/* Desktop : texte à gauche, « ticket » prix + boutons à droite, centrés verticalement */}
       <div className="mx-auto grid max-w-6xl items-center gap-8 rounded-3xl bg-bois px-6 py-10 text-creme shadow-[var(--shadow-bois)] sm:px-12 sm:py-12 lg:grid-cols-[1fr_20rem] lg:gap-12" data-reveal>
         <div>
@@ -69,8 +69,8 @@ function LignePrix({ nom, prix, note, locale }: { nom: string; prix: number; not
     <li className="py-3">
       <div className="flex items-baseline gap-4">
         <h3 className="text-[1.1875rem] leading-snug">{nom}</h3>
-        <span aria-hidden="true" className="flex-1 translate-y-[-0.3rem] border-b border-dotted border-bois/30" />
-        <span className="whitespace-nowrap text-xl text-bois tabular-nums">{formatPrix(prix, locale)}</span>
+        <span aria-hidden="true" className="flex-1 translate-y-[-0.3rem] border-b border-dotted border-titre/30" />
+        <span className="whitespace-nowrap text-xl text-titre tabular-nums">{formatPrix(prix, locale)}</span>
       </div>
       {note && <p className="mt-1 text-[0.9375rem] leading-relaxed text-ecorce">{note}</p>}
     </li>
@@ -79,9 +79,9 @@ function LignePrix({ nom, prix, note, locale }: { nom: string; prix: number; not
 
 function ReveillonCarte({ locale }: { locale: Locale }) {
   return (
-    <section id="reveillon" aria-labelledby="reveillon-titre" className="scroll-mt-[calc(var(--h-entete)+4.75rem)] rounded-3xl border-4 border-double border-bois/35 bg-creme-fonce px-5 py-10 sm:px-10 sm:py-12">
-      <p className="kicker flex items-center gap-2"><Sparkles aria-hidden="true" className="h-4 w-4 text-bois" />{r.kicker[locale]}</p>
-      <h2 id="reveillon-titre" className="titre-section mt-3 !text-[clamp(2.25rem,6vw,3.5rem)] text-bois">{r.titre[locale]}</h2>
+    <section id="reveillon" aria-labelledby="reveillon-titre" className="scroll-mt-[calc(var(--h-entete)+4.75rem)] rounded-3xl border-4 border-double border-titre/35 bg-papier-2 px-5 py-10 sm:px-10 sm:py-12">
+      <p className="kicker flex items-center gap-2"><Sparkles aria-hidden="true" className="h-4 w-4 text-titre" />{r.kicker[locale]}</p>
+      <h2 id="reveillon-titre" className="titre-section mt-3 !text-[clamp(2.25rem,6vw,3.5rem)] text-titre">{r.titre[locale]}</h2>
       <p className="mt-3 font-serif text-xl italic leading-relaxed text-ecorce">{r.accroche[locale]}</p>
 
       <ul className="mt-6 space-y-2">
@@ -93,10 +93,10 @@ function ReveillonCarte({ locale }: { locale: Locale }) {
         {r.etapes.map((e) => (
           <div key={e.titre.fr} className="text-center">
             {/* Intitulé du service entre deux filets fins */}
-            <p className="flex items-center justify-center gap-4 font-serif text-lg italic text-bois">
-              <span aria-hidden="true" className="h-px w-10 bg-bois/30 sm:w-16" />
+            <p className="flex items-center justify-center gap-4 font-serif text-lg italic text-titre">
+              <span aria-hidden="true" className="h-px w-10 bg-titre/30 sm:w-16" />
               {e.titre[locale]}
-              <span aria-hidden="true" className="h-px w-10 bg-bois/30 sm:w-16" />
+              <span aria-hidden="true" className="h-px w-10 bg-titre/30 sm:w-16" />
             </p>
             {e.plats.map((p, i) => (
               <div key={p.fr}>

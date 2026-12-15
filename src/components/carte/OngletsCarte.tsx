@@ -70,7 +70,7 @@ export default function OngletsCarte({ onglets, locale }: { onglets: Onglet[]; l
     if (el) el.scrollBy({ left: sens * el.clientWidth * 0.7, behavior: "smooth" });
   };
 
-  const fleche = "absolute inset-y-0 z-10 flex w-14 items-center text-bois transition-opacity duration-300";
+  const fleche = "absolute inset-y-0 z-10 flex w-14 items-center text-titre transition-opacity duration-300";
 
   return (
     <div className="relative mx-auto max-w-4xl">
@@ -86,7 +86,7 @@ export default function OngletsCarte({ onglets, locale }: { onglets: Onglet[]; l
               data-onglet={o.id}
               aria-current={actif === o.id ? "true" : undefined}
               className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-full px-4 text-sm font-semibold transition-colors ${
-                actif === o.id ? "bg-bois text-creme" : "text-bois hover:bg-bois/10"
+                actif === o.id ? "bg-bois text-creme" : "text-titre hover:bg-titre/10"
               }`}
             >
               {o.label}
@@ -100,7 +100,7 @@ export default function OngletsCarte({ onglets, locale }: { onglets: Onglet[]; l
         aria-label={FLECHES[locale][0]}
         tabIndex={-1}
         onClick={() => defiler(-1)}
-        className={`${fleche} left-0 justify-start bg-linear-to-r from-creme via-creme/90 to-transparent pl-2 ${bords.gauche ? "opacity-100" : "pointer-events-none opacity-0"}`}
+        className={`${fleche} left-0 justify-start bg-linear-to-r from-papier via-papier/90 to-transparent pl-2 ${bords.gauche ? "opacity-100" : "pointer-events-none opacity-0"}`}
       >
         <ChevronLeft className="size-6" aria-hidden="true" />
       </button>
@@ -109,7 +109,7 @@ export default function OngletsCarte({ onglets, locale }: { onglets: Onglet[]; l
         aria-label={FLECHES[locale][1]}
         tabIndex={-1}
         onClick={() => defiler(1)}
-        className={`${fleche} right-0 justify-end bg-linear-to-l from-creme via-creme/90 to-transparent pr-2 ${bords.droite ? "opacity-100" : "pointer-events-none opacity-0"}`}
+        className={`${fleche} right-0 justify-end bg-linear-to-l from-papier via-papier/90 to-transparent pr-2 ${bords.droite ? "opacity-100" : "pointer-events-none opacity-0"}`}
       >
         <ChevronRight className="size-6" aria-hidden="true" />
       </button>

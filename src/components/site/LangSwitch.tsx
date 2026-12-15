@@ -13,7 +13,7 @@ export default function LangSwitch({ locale, page }: { locale: Locale; page: "ho
             hrefLang={l}
             lang={l}
             aria-current={l === locale ? "page" : undefined}
-            className={`inline-flex min-h-11 min-w-11 items-center justify-center rounded-full transition-colors hover:text-creme ${l === locale ? "text-creme underline decoration-2 underline-offset-4" : ""}`}
+            className={`inline-flex min-h-11 min-w-9 min-[400px]:min-w-11 items-center justify-center rounded-full transition-colors hover:text-creme ${l === locale ? "text-creme underline decoration-2 underline-offset-4" : ""}`}
           >
             {l}
           </Link>

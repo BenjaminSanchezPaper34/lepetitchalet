@@ -14,7 +14,7 @@ export default function WifiBouton({
   libelle,
   libelleCopie,
   icone = "copie",
-  className = "btn btn-ligne mt-3 min-h-11 text-base text-bois hover:bg-bois hover:text-creme",
+  className = "btn btn-ligne mt-3 min-h-11 text-base text-titre hover:bg-bois hover:text-creme",
 }: {
   motDePasse: string;
   libelle: string;

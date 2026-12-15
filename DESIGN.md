@@ -41,8 +41,11 @@ du site Muse et des supports print (carte, cartes de visite, stories). Pas de br
 Alternance des fonds : nuit (hero) → crème (ouverture) → nuit (spécialités photo) → crème (carte)
 → crème + texture papier (avis) → bois (pied de page). Deux fonds identiques ne se touchent jamais.
 
-**Apparence** : A, clair assumé (`color-scheme: only light`, depuis le 15/12/2026). La DA crème et bois
-n'existe qu'en clair ; Safari ne doit pas la repeindre (voir `PAPER34-DESIGN-KIT/MODE-SOMBRE.md`).
+**Apparence** : B, thème sombre « Veillée » dessiné (15/12/2026), autodétecté sur téléphone et ordinateur,
+forçable par le bouton soleil/lune de l'en-tête. But : ne pas éblouir dans le noir, économiser l'écran OLED.
+Rôles qui changent : papier `#FFF9EF`→`#120E0B`, papier-2 `#F4EAD9`→`#1B1511`, encre `#1D1D1F`→`#E8DCCB`,
+titre (bois en texte) `#6A4430`→`#D4AB80`, écorce →`#B39A85`, nuit →`#070504`. Fixes : crème (texte sur sombre),
+bois (boutons), braise, texture bois du pied de page. Photos à 90 % de luminosité, logos partenaires sur plaque claire tamisée.
 
 ## 2. Typographie (alignée sur les supports imprimés, auto-hébergée)
 

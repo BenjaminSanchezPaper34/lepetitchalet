@@ -17,10 +17,10 @@ export default function Instagram({ locale }: { locale: Locale }) {
   const t = dict[locale].instagram;
   if (posts.length === 0) return null;
   return (
-    <section id="instagram" aria-labelledby="instagram-titre" className="bg-creme py-20 sm:py-28">
+    <section id="instagram" aria-labelledby="instagram-titre" className="bg-papier py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 text-center sm:px-8" data-reveal>
         <p className="kicker">{t.kicker}</p>
-        <h2 id="instagram-titre" className="titre-section mt-3 text-bois">{t.titre}</h2>
+        <h2 id="instagram-titre" className="titre-section mt-3 text-titre">{t.titre}</h2>
       </div>
 
       <ul
@@ -34,7 +34,7 @@ export default function Instagram({ locale }: { locale: Locale }) {
               href={p.lien}
               target="_blank"
               rel="noopener"
-              className="group relative block aspect-[4/5] overflow-hidden rounded-carte bg-creme-fonce shadow-bois"
+              className="group relative block aspect-[4/5] overflow-hidden rounded-carte bg-papier-2 shadow-bois"
             >
               <Image
                 src={`/instagram/${p.id}.webp`}

@@ -12,6 +12,12 @@
   --color-nuit: #1d1d1f;        /* sections sombres + texte courant */
   --color-ecorce: #876959;      /* texte secondaire, jamais une action */
   --color-braise: #e0a36a;      /* uniquement la lueur du grill */
+  /* Rôles qui changent avec le thème (clair : papier de la carte ; sombre : « Veillée »).
+   * creme / nuit / bois restent des matières fixes (texte sur sections sombres, boutons). */
+  --color-papier: #fff9ef;      /* fond de page */
+  --color-papier-2: #f4ead9;    /* fond alterné */
+  --color-encre: #1d1d1f;       /* texte courant */
+  --color-titre: #6a4430;       /* le bois quand il est texte : titres, prix, filets */
 
   --font-display: var(--font-bebas), "Bebas Neue", Impact, sans-serif;
   --font-sans: var(--font-outfit), Outfit, system-ui, sans-serif;
@@ -25,8 +31,8 @@
 @layer base {
   html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--h-entete) + 1rem); }
   body {
-    background: var(--color-creme);
-    color: var(--color-nuit);
+    background: var(--color-papier);
+    color: var(--color-encre);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -34,7 +40,7 @@
   h1, h2, h3 { text-wrap: balance; }
   p { text-wrap: pretty; }
   ::selection { background: var(--color-bois); color: var(--color-creme); }
-  :focus-visible { outline: 2px solid var(--color-bois); outline-offset: 3px; border-radius: 4px; }
+  :focus-visible { outline: 2px solid var(--color-titre); outline-offset: 3px; border-radius: 4px; }
 }
 
 @layer components {
@@ -77,7 +83,7 @@
   /* Lavis du papier Le Petit Chalet, en une seule feuille sur toute la section (plus de répétition) :
    * portrait sous 768 px, paysage au-delà. Les taches restent en bas, le haut clair porte le texte. */
   .papier {
-    background-color: var(--color-creme-fonce);
+    background-color: var(--color-papier-2);
     background-image: url("/images/papier-portrait.webp");
     background-size: cover;
     background-position: center bottom;
@@ -105,7 +111,49 @@
 }
 
 /* Hauteur de l'en-tête fixe, mesurée en JS (HeaderFond) ; valeur de repli avant mesure */
-:root { --h-entete: 6.5rem; color-scheme: only light; } /* clair assumé : bloque le mode sombre adaptatif de Safari */
+:root { --h-entete: 6.5rem; }
+
+/* ------------------------------------------------------------------
+ * Mode sombre « Veillée » (15/12/2026, PAPER34-DESIGN-KIT/MODE-SOMBRE.md)
+ * But : ne pas éblouir dans le noir + économie d'énergie sur écran OLED.
+ * Fond quasi noir chaud (jamais #000 : traînées OLED), texte lait chaud (jamais blanc pur),
+ * bois éclairci pour rester lisible. Autodétecté (téléphone et ordinateur), forçable par le
+ * bouton soleil/lune : data-theme="light" | "dark" sur <html>, posé avant le premier rendu.
+ * Le bloc de valeurs est volontairement répété : une fois pour l'autodétection, une fois
+ * pour le choix forcé (CSS ne sait pas partager un bloc entre @media et sélecteur).
+ * ------------------------------------------------------------------ */
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-papier: #120e0b;   /* Âtre : fond de page */
+    --color-papier-2: #1b1511; /* Poutre : fond alterné */
+    --color-encre: #e8dccb;    /* Lait chaud : texte courant */
+    --color-titre: #d4ab80;    /* Copeau : le bois éclairci */
+    --color-ecorce: #b39a85;   /* Écorce claire : texte secondaire */
+    --color-nuit: #070504;     /* sections sombres : toujours les plus profondes */
+    --shadow-bois: 0 18px 40px -18px rgb(0 0 0 / 0.6);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-papier: #120e0b;
+  --color-papier-2: #1b1511;
+  --color-encre: #e8dccb;
+  --color-titre: #d4ab80;
+  --color-ecorce: #b39a85;
+  --color-nuit: #070504;
+  --shadow-bois: 0 18px 40px -18px rgb(0 0 0 / 0.6);
+}
+/* En sombre : photos légèrement atténuées (pas d'éblouissement), logos partenaires sur une
+ * petite plaque claire tamisée (fond blanc d'origine, sinon illisibles). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) main img:not(.plaque-logo img) { filter: brightness(0.9); }
+  :root:not([data-theme="light"]) .plaque-logo { background: #ddd3c4; border-radius: 0.75rem; padding: 0.5rem; }
+}
+:root[data-theme="dark"] main img:not(.plaque-logo img) { filter: brightness(0.9); }
+:root[data-theme="dark"] .plaque-logo { background: #ddd3c4; border-radius: 0.75rem; padding: 0.5rem; }
 
 /* Barre d'actions mobile : la fin de page ne passe jamais dessous */
 @media (max-width: 767px) {

@@ -4,7 +4,7 @@ import { dict, type Locale } from "@/content/i18n";
 export default function Essentiel({ locale }: { locale: Locale }) {
   const t = dict[locale].essentiel;
   return (
-    <section className="bg-creme px-5 py-20 sm:px-8 sm:py-28">
+    <section className="bg-papier px-5 py-20 sm:px-8 sm:py-28">
       <div className="mx-auto max-w-6xl" data-reveal>
         <h2 className="kicker">{t.titre}</h2>
         <ul className="mt-6 grid gap-5 text-lg leading-relaxed sm:text-xl lg:grid-cols-3 lg:gap-10">

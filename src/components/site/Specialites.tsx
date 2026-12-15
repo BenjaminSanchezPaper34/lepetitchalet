@@ -15,11 +15,11 @@ const alts: Record<Locale, Record<keyof typeof photos, string>> = {
 export default function Specialites({ locale }: { locale: Locale }) {
   const t = dict[locale].specialites;
   return (
-    <section className="bg-creme-fonce px-5 py-20 sm:px-8 sm:py-28">
+    <section className="bg-papier-2 px-5 py-20 sm:px-8 sm:py-28">
       <div className="mx-auto max-w-6xl">
         <div data-reveal>
           <p className="kicker">{t.kicker}</p>
-          <h2 className="titre-section mt-3 max-w-3xl text-bois">{t.titre}</h2>
+          <h2 className="titre-section mt-3 max-w-3xl text-titre">{t.titre}</h2>
         </div>
         {/* Mobile : carrousel au doigt (la carte suivante dépasse pour inviter à glisser) ; grille dès 768 px */}
         <ul
@@ -39,8 +39,8 @@ export default function Specialites({ locale }: { locale: Locale }) {
                   className="object-cover transition-transform duration-700 ease-[var(--ease-chaud)] group-hover:scale-105"
                 />
               </div>
-              <h3 className="mt-5 font-display text-3xl uppercase text-bois">{it.titre}</h3>
-              <p className="mt-2 text-base leading-relaxed text-nuit/80">{it.texte}</p>
+              <h3 className="mt-5 font-display text-3xl uppercase text-titre">{it.titre}</h3>
+              <p className="mt-2 text-base leading-relaxed text-encre/80">{it.texte}</p>
             </li>
           ))}
         </ul>
