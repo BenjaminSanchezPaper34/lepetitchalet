@@ -46,8 +46,8 @@ export default function Header({ locale, page }: { locale: Locale; page: "home" 
               <li><Link className="lien" href={`${r.home}#infos`}>{t.nav.infos}</Link></li>
             )}
           </ul>
-          <ThemeToggle locale={locale} />
           <LangSwitch locale={locale} page={page} />
+          <ThemeToggle locale={locale} />
           <a href={site.tel.lien} className="btn btn-bois hidden min-h-11 gap-1.5 px-3 md:inline-flex text-[0.9375rem] sm:gap-2 sm:px-5" aria-label={`${t.nav.reserver}, ${site.tel.affiche}`}>
             <Phone aria-hidden="true" className="h-4 w-4" />
             {t.nav.reserver}
