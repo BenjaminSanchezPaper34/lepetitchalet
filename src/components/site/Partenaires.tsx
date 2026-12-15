@@ -18,7 +18,7 @@ export default function Partenaires({ locale }: { locale: Locale }) {
           <h2 id="partenaires-titre" className="titre-section mt-3 !text-[clamp(2rem,6vw,3.25rem)] text-bois">{t.titre}</h2>
           <p className="mt-3 text-base leading-relaxed text-nuit/80">{t.intro}</p>
         </div>
-        <ul className="mt-10 grid gap-3 sm:grid-cols-3 sm:gap-6" data-reveal-group>
+        <ul className="mt-10 grid gap-3 sm:grid-cols-3 sm:gap-6 lg:grid-cols-5 lg:gap-4" data-reveal-group>
           {site.partenaires.map((p) => {
             const contenu = (
               <>

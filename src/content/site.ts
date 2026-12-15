@@ -44,6 +44,21 @@ export const site = {
       desc: { fr: "Gestion et location d’appartements au pied des pistes", ca: "Gestió i lloguer d’apartaments a peu de pistes", es: "Gestión y alquiler de apartamentos a pie de pistas", en: "Apartment management and rentals by the slopes" },
       url: "https://lcb-apartaments-apartment.andorrahotels.net/fr/" as string | undefined,
     },
+    // Ajoutés le 15/12/2026 (logos fournis par Seb)
+    {
+      nom: "Confortsky",
+      logo: "/images/partenaires/confortsky.webp",
+      largeur: 640, hauteur: 166,
+      desc: { fr: "Appartements et chambres à louer au pied des pistes", ca: "Apartaments i habitacions de lloguer a peu de pistes", es: "Apartamentos y habitaciones en alquiler a pie de pistas", en: "Apartments and rooms to rent by the slopes" },
+      url: "https://www.confortsky.com/fr/" as string | undefined,
+    },
+    {
+      nom: "Kione Resorts",
+      logo: "/images/partenaires/kione-resorts.webp",
+      largeur: 363, hauteur: 320,
+      desc: { fr: "Appartements de vacances au Pas de la Case", ca: "Apartaments de vacances al Pas de la Casa", es: "Apartamentos vacacionales en el Pas de la Casa", en: "Holiday apartments in Pas de la Casa" },
+      url: "https://www.kioneresorts.com/fr/" as string | undefined,
+    },
   ],
   liens: {
     instagram: "https://www.instagram.com/petitchaletandorre/",
