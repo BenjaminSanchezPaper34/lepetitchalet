@@ -41,6 +41,9 @@ du site Muse et des supports print (carte, cartes de visite, stories). Pas de br
 Alternance des fonds : nuit (hero) → crème (ouverture) → nuit (spécialités photo) → crème (carte)
 → crème + texture papier (avis) → bois (pied de page). Deux fonds identiques ne se touchent jamais.
 
+**Apparence** : A, clair assumé (`color-scheme: only light`, depuis le 15/12/2026). La DA crème et bois
+n'existe qu'en clair ; Safari ne doit pas la repeindre (voir `PAPER34-DESIGN-KIT/MODE-SOMBRE.md`).
+
 ## 2. Typographie (alignée sur les supports imprimés, auto-hébergée)
 
 - **Display — Bebas Neue** (OFL, `next/font/local`) : titres de section, date d'ouverture.
